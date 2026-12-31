@@ -7,7 +7,11 @@
 
   const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const LEAD_NOTIFY_EMAIL = "itishreegoyal2115@gmail.com";
-  const FORMSUBMIT_URL = `https://formsubmit.co/ajax/${LEAD_NOTIFY_EMAIL}`;
+
+  function resolveLeadRelayUrl() {
+    const meta = document.querySelector('meta[name="nitgate-lead-relay"]');
+    return ((window.NITGATE_LEAD_RELAY || (meta && meta.content) || "") + "").trim();
+  }
 
   // Resolve backend API base: same origin when served by FastAPI, or https://api.nitgate.in when deployed statically
   function resolveApiBase() {
@@ -526,17 +530,49 @@
       }
 
       try {
-        const resp = await fetch(FORMSUBMIT_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(emailPayload),
-        });
-        const data = await resp.json().catch(() => ({}));
-        if (!resp.ok || data.success === false || data.success === "false") {
-          throw new Error(data.message || `HTTP ${resp.status}`);
+        const relayUrl = resolveLeadRelayUrl();
+        const mailSubject = encodeURIComponent(subjectText);
+        const mailBody = encodeURIComponent(
+          formatEmailLines({
+            Name: payload.full_name,
+            Work_Email: payload.work_email,
+            Company: payload.company,
+            Phone: payload.phone,
+            Deployment: payload.deployment_pref,
+            Use_Case_or_Topic: payload.use_case || payload.topic,
+            Details: payload.notes || payload.message,
+          })
+        );
+        const mailtoHref = `mailto:${LEAD_NOTIFY_EMAIL}?subject=${mailSubject}&body=${mailBody}`;
+
+        if (!relayUrl) {
+          fb.className = "form-feedback ok";
+          fb.innerHTML = `Opening your email client to send directly to <b>${LEAD_NOTIFY_EMAIL}</b>... <a href="${mailtoHref}" style="text-decoration:underline;color:#fff;font-weight:700;">Click here if it did not open automatically</a>.`;
+          window.location.href = mailtoHref;
+          return;
+        }
+
+        if (relayUrl.includes("script.google.com")) {
+          // Google Apps Script Web App handles cross-origin POST reliably via text/plain + no-cors
+          await fetch(relayUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(emailPayload),
+          });
+        } else {
+          const resp = await fetch(relayUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(emailPayload),
+          });
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok || data.ok === false || data.success === false || data.success === "false") {
+            throw new Error(data.error || data.message || `HTTP ${resp.status}`);
+          }
         }
         fb.className = "form-feedback ok";
-        fb.textContent = `Thank you, ${payload.full_name}! Your inquiry has been delivered to ${LEAD_NOTIFY_EMAIL} and our engineering team will contact you shortly.`;
+        fb.textContent = `Thank you, ${payload.full_name}! Your inquiry has been delivered to ${LEAD_NOTIFY_EMAIL} and our team will contact you shortly.`;
         form.reset();
       } catch (err) {
         const mailSubject = encodeURIComponent(subjectText);
@@ -552,7 +588,7 @@
           })
         );
         fb.className = "form-feedback err";
-        fb.innerHTML = `Direct browser email relay could not complete (${err.message}). <a href="mailto:${LEAD_NOTIFY_EMAIL}?subject=${mailSubject}&body=${mailBody}" style="text-decoration:underline;color:#fff;font-weight:700;">Click here to open your email app addressed to ${LEAD_NOTIFY_EMAIL}</a> with your details pre-filled.`;
+        fb.innerHTML = `Direct browser relay could not complete (${err.message}). <a href="mailto:${LEAD_NOTIFY_EMAIL}?subject=${mailSubject}&body=${mailBody}" style="text-decoration:underline;color:#fff;font-weight:700;">Click here to send directly to ${LEAD_NOTIFY_EMAIL}</a>.`;
       } finally {
         if (btn) {
           btn.disabled = false;
