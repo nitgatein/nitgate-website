@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="NitGate Favicon">
+  <defs>
+    <linearGradient id="fg-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111d3c" />
+      <stop offset="100%" stop-color="#050814" />
+    </linearGradient>
+    <linearGradient id="fg-rim" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="fg-bridge" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp Shield Backdrop Legible at 16px -->
+  <path
+    d="M 32 3 L 57 12 L 56 32 C 55 46 44 56 32 61 C 20 56 9 46 8 32 L 7 12 Z"
+    fill="url(#fg-bg)"
+    stroke="url(#fg-rim)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Bold Monogram N -->
+  <rect x="16" y="17" width="8" height="30" rx="2" fill="#f8fafc" />
+  <rect x="40" y="17" width="8" height="30" rx="2" fill="#e0f2fe" />
+  <path d="M 19 17 L 25.5 17 L 45 47 L 38.5 47 Z" fill="url(#fg-bridge)" />
+
+  <!-- High-Contrast Core Diamond -->
+  <path d="M 32 25 L 38 32 L 32 39 L 26 32 Z" fill="#060c1d" />
+  <path d="M 32 27.2 L 36 32 L 32 36.8 L 28 32 Z" fill="#22c55e" />
+</svg>

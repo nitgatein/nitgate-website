@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="460" height="116" fill="none" role="img" aria-label="NitGate — Zero-Egress AI Security">
+  <defs>
+    <linearGradient id="lg-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="52%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <radialGradient id="lg-obsidian" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#132245" />
+      <stop offset="60%" stop-color="#091024" />
+      <stop offset="100%" stop-color="#040712" />
+    </radialGradient>
+    <linearGradient id="lg-bridge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="lg-core" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff" />
+      <stop offset="45%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="lg-gate-text" x1="226" y1="22" x2="365" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full Dark Obsidian Glass Pill Container -->
+  <rect x="2" y="2" width="456" height="112" rx="24" fill="#070c1b" stroke="rgba(148,163,184,0.22)" stroke-width="1.5" />
+
+  <!-- NitGate Emblem -->
+  <g transform="translate(14, 10) scale(0.188)">
+    <path
+      d="M 256 30 L 434 94 C 444 98 450 107 450 118 L 446 254 C 444 358 366 436 266 477 C 260 480 252 480 246 477 C 146 436 68 358 66 254 L 62 118 C 62 107 68 98 78 94 Z"
+      fill="url(#lg-obsidian)"
+      stroke="url(#lg-rim)"
+      stroke-width="14"
+      stroke-linejoin="round"
+    />
+    <path d="M 232 68 L 256 54 L 280 68 L 256 80 Z" fill="#38bdf8" opacity="0.9" />
+    <path d="M 244 432 L 256 450 L 268 432 L 256 420 Z" fill="#22c55e" opacity="0.9" />
+    <path d="M 148 158 L 192 138 L 192 372 L 148 352 Z" fill="#f8fafc" />
+    <path d="M 320 140 L 364 160 L 364 352 L 320 374 Z" fill="#dbeafe" />
+    <path d="M 176 142 L 206 142 L 336 318 L 336 370 L 306 370 L 176 194 Z" fill="url(#lg-bridge)" />
+    <path d="M 256 218 L 292 256 L 256 294 L 220 256 Z" fill="#060c1d" stroke="#38bdf8" stroke-width="5" />
+    <path d="M 256 230 L 280 256 L 256 282 L 232 256 Z" fill="url(#lg-core)" />
+  </g>
+
+  <!-- Crisp Wordmark -->
+  <text x="128" y="62" font-family="'Inter', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="#f8fafc">Nit</tspan><tspan fill="url(#lg-gate-text)">Gate</tspan>
+  </text>
+
+  <!-- Tagline + Sovereign Domain Badge -->
+  <circle cx="133" cy="86" r="4" fill="#22c55e" />
+  <text x="145" y="90" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#94a3b8">
+    ZERO-EGRESS AI SECURITY <tspan fill="#38bdf8">&#8226; NITGATE.IN</tspan>
+  </text>
+</svg>

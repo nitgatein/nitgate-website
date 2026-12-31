@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="NitGate — Zero-Egress AI Security &amp; DPDP Privacy Firewall">
+  <defs>
+    <radialGradient id="og-glow-1" cx="22%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="og-glow-2" cx="84%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="og-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="52%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="og-title-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="og-bridge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="og-core" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff" />
+      <stop offset="40%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <pattern id="og-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(148,163,184,0.07)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="1200" height="630" fill="#050814" />
+  <rect width="1200" height="630" fill="url(#og-grid)" />
+  <rect width="1200" height="630" fill="url(#og-glow-1)" />
+  <rect width="1200" height="630" fill="url(#og-glow-2)" />
+
+  <!-- Frosted Glass Card Container -->
+  <rect x="52" y="52" width="1096" height="526" rx="34" fill="rgba(15,23,42,0.72)" stroke="rgba(148,163,184,0.22)" stroke-width="2" />
+  <line x1="88" y1="52" x2="1112" y2="52" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+
+  <!-- Left Large Emblem -->
+  <g transform="translate(105, 132) scale(0.68)">
+    <path
+      d="M 256 30 L 434 94 C 444 98 450 107 450 118 L 446 254 C 444 358 366 436 266 477 C 260 480 252 480 246 477 C 146 436 68 358 66 254 L 62 118 C 62 107 68 98 78 94 Z"
+      fill="#091024"
+      stroke="url(#og-rim)"
+      stroke-width="12"
+      stroke-linejoin="round"
+    />
+    <path d="M 232 68 L 256 54 L 280 68 L 256 80 Z" fill="#38bdf8" opacity="0.9" />
+    <path d="M 244 432 L 256 450 L 268 432 L 256 420 Z" fill="#22c55e" opacity="0.9" />
+    <path d="M 148 158 L 192 138 L 192 372 L 148 352 Z" fill="#f8fafc" />
+    <path d="M 320 140 L 364 160 L 364 352 L 320 374 Z" fill="#dbeafe" />
+    <path d="M 176 142 L 206 142 L 336 318 L 336 370 L 306 370 L 176 194 Z" fill="url(#og-bridge)" />
+    <path d="M 256 218 L 292 256 L 256 294 L 220 256 Z" fill="#060c1d" stroke="#38bdf8" stroke-width="4" />
+    <path d="M 256 230 L 280 256 L 256 282 L 232 256 Z" fill="url(#og-core)" />
+  </g>
+
+  <!-- Live Status Pill -->
+  <rect x="460" y="138" width="356" height="36" rx="18" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.34)" />
+  <circle cx="484" cy="156" r="5" fill="#22c55e" />
+  <text x="500" y="161" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8" fill="#bae6fd">
+    DPDP 2023 • ZERO-EGRESS VPC &amp; SAAS
+  </text>
+
+  <!-- Main Wordmark -->
+  <text x="456" y="256" font-family="'Inter', 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="88" font-weight="800" letter-spacing="-2.5">
+    <tspan fill="#f8fafc">Nit</tspan><tspan fill="url(#og-title-grad)">Gate</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="460" y="312" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="600" fill="#e2e8f0">
+    Sovereign AI Security, PII Firewall &amp; Agentic Guardrails
+  </text>
+  <text x="460" y="350" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#94a3b8">
+    Prompts &#8226; RAG Docs &#8226; MCP Tools &#8226; Text-to-SQL &#8226; PK&#8594;FK DB Cloning
+  </text>
+
+  <!-- Feature Pills -->
+  <g font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="460" y="404" width="182" height="42" rx="10" fill="rgba(2,6,23,0.78)" stroke="rgba(56,189,248,0.38)" />
+    <text x="551" y="430" fill="#38bdf8">nitgate-core:v1</text>
+
+    <rect x="658" y="404" width="192" height="42" rx="10" fill="rgba(2,6,23,0.78)" stroke="rgba(168,85,247,0.38)" />
+    <text x="754" y="430" fill="#c084fc">nitgate-guard:v2</text>
+
+    <rect x="866" y="404" width="212" height="42" rx="10" fill="rgba(2,6,23,0.78)" stroke="rgba(34,197,94,0.38)" />
+    <text x="972" y="430" fill="#4ade80">https://nitgate.in</text>
+  </g>
+</svg>

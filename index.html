@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NitGate — Zero-Egress AI Security, DPDP PII Firewall &amp; Guardrails</title>
+  <meta name="description" content="NitGate (nitgate.in) is a zero-egress AI security gateway for India DPDP Act compliance, Aadhaar/PAN redaction, prompt &amp; SQL injection blocking, MCP tool security, and PK-&gt;FK synthetic DB cloning." />
+  <meta name="keywords" content="NitGate, AI Security Gateway India, DPDP Act 2023 PII Firewall, Aadhaar PAN Masking API, Prompt Injection Guard, Agentic AI Firewall, MCP Security, SQL Injection Guard, Synthetic Database Cloning, Self-Hosted VPC AI Firewall" />
+  <meta name="author" content="NitGate Security (nitgate.in)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#050814" />
+  <link rel="canonical" href="https://nitgate.in/" />
+  <link rel="alternate" hreflang="en-in" href="https://nitgate.in/" />
+  <link rel="alternate" hreflang="x-default" href="https://nitgate.in/" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/nitgate-favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./assets/nitgate-icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="NitGate Security" />
+  <meta property="og:url" content="https://nitgate.in/" />
+  <meta property="og:title" content="NitGate — Zero-Egress AI Security, DPDP PII Firewall &amp; Guardrails" />
+  <meta property="og:description" content="Protect prompts, RAG pipelines, MCP agent tools, SQL queries, and synthetic staging databases inside your VPC with proprietary Dual-SLM intelligence." />
+  <meta property="og:image" content="https://nitgate.in/assets/nitgate-og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="NitGate Zero-Egress AI Security &amp; DPDP PII Firewall Platform" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:domain" content="nitgate.in" />
+  <meta name="twitter:url" content="https://nitgate.in/" />
+  <meta name="twitter:title" content="NitGate — Sovereign AI Security &amp; DPDP PII Firewall" />
+  <meta name="twitter:description" content="Zero-egress PII tokenization, Agentic Tool/MCP firewall &amp; PK->FK synthetic DB cloning (nitgate.in)." />
+  <meta name="twitter:image" content="https://nitgate.in/assets/nitgate-og.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "NitGate Security",
+        "url": "https://nitgate.in/",
+        "logo": "https://nitgate.in/assets/nitgate-icon.png",
+        "email": "itishreegoyal2115@gmail.com",
+        "description": "Sovereign Zero-Egress AI Security, DPDP Privacy Firewall, Agentic Guardrails, and Synthetic DB Cloning platform built in Pune & Jaipur, India.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pune & Jaipur",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "NitGate AI Security & DPDP PII Firewall",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Linux, Docker, Kubernetes, AWS VPC, GCP VPC, On-Premises",
+        "url": "https://nitgate.in/",
+        "featureList": [
+          "India DPDP Act Aadhaar, PAN, GSTIN, UPI & HIPAA PHI Tokenization",
+          "Prompt Injection, Jailbreak & Base64 Obfuscation Defense",
+          "MCP Tool Schema Pinning, SSRF & Shell Injection Firewall",
+          "Text-to-SQL Guard & Surgical RAG Quarantine",
+          "Primary-to-Foreign-Key Synthetic Staging Database Cloning"
+        ],
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2500",
+          "highPrice": "15000",
+          "offerCount": "3"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does NitGate comply with India's DPDP Act 2023 and RBI data localization?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NitGate detects Aadhaar (Verhoeff), PAN, GSTIN, UPI, and personal identifiers inside your own VPS or private VPC, replacing sensitive values with reversible AES-256-GCM tokens before external LLMs see them and storing zero raw PII in audit logs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can NitGate be deployed inside our own VPS or air-gapped AWS/GCP VPC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. NitGate ships as a compiled appliance container and Helm/Terraform VPC bundle powered by local nitgate-core:v1 and nitgate-guard:v2 SLMs, supporting completely air-gapped offline Ed25519 licensing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Client-VPS BYOC pricing work when we supply our own server compute?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Client-VPS deployments use a one-time onboarding package (including 5,00,000 starter credits valid for 45 days), transitioning to a ₹15,000/month platform floor plus ₹0.03 per overage security credit with zero GPU markup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What agentic AI and MCP security threats does NitGate block?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NitGate inspects prompt injections, poisoned RAG chunks, SHA-256 MCP schema rug-pulls, persistent agent memory poisoning, SSRF cloud-metadata calls, shell metacharacters, Text-to-SQL drops, and Denial-of-Wallet retry loops."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="bg-mesh-canvas" aria-hidden="true"></canvas>
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Sticky Frosted Glass Navbar -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="./" class="brand-mark" aria-label="NitGate Home">
+          <img src="./assets/nitgate-icon.svg" alt="NitGate Shield Emblem" class="brand-emblem" width="42" height="42" />
+          <div class="brand-text">
+            <strong>NitGate</strong>
+            <span>nitgate.in</span>
+          </div>
+        </a>
+
+        <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+          <a href="#product">Product</a>
+          <a href="#demo">Live Demo</a>
+          <a href="#about">About &amp; Vision</a>
+          <a href="#pricing">Pricing</a>
+          <a href="./docs.html">API Docs</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="./docs.html" class="btn btn-glass btn-sm">API Docs</a>
+          <a href="#request-demo" class="btn btn-primary btn-sm">Request Demo</a>
+          <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <span class="pill-badge">
+                <span class="live-dot"></span>
+                DPDP Act 2023 Ready • Zero-Egress VPC &amp; SaaS
+              </span>
+              <h1 class="hero-title">
+                The Sovereign <span class="gradient-text">AI Security &amp; PII Firewall</span> for Modern Enterprises
+              </h1>
+              <p class="hero-sub">
+                NitGate sits inline between your apps, LLMs, AI agents, and databases — masking Indian &amp; global PII, stopping prompt/SQL injections, quarantining poisoned RAG &amp; MCP schemas, and cloning FK-safe staging DBs inside your own perimeter.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#request-demo" class="btn btn-primary">Book a 15-Min Pilot</a>
+                <a href="#demo" class="btn btn-glass">Try Animated Demo</a>
+                <a href="./docs.html" class="btn btn-glass">Explore API Docs &rarr;</a>
+              </div>
+
+              <div class="hero-metrics">
+                <div class="metric-chip">
+                  <div class="val">100.0%</div>
+                  <div class="lbl">Verified Stratified Accuracy (2,998/2,998)</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="val">&lt; 2 ms</div>
+                  <div class="lbl">Tier-0 Security &amp; Checksum Core</div>
+                </div>
+                <div class="metric-chip">
+                  <div class="val">0 Bytes</div>
+                  <div class="lbl">Raw PII Stored or Sent Outbound</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animated Hero Live Stage -->
+            <div class="glass glass-interactive hero-stage">
+              <div class="terminal-header">
+                <div class="win-dots"><span></span><span></span><span></span></div>
+                <span style="display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--text-muted);font-family:var(--font-mono);">
+                  <img src="./assets/nitgate-icon.svg" alt="" width="18" height="18" style="display:block;" />
+                  nitgate.in • inline control plane
+                </span>
+                <span id="hero-verdict-badge" class="verdict-pill allow">TOKENIZE</span>
+              </div>
+
+              <div class="packet-flow">
+                <div class="flow-box">
+                  <div class="flow-label"><span>Inbound Unsanitized Stream</span><span>RAW INPUT</span></div>
+                  <div id="hero-in-text" class="code-line">Initializing packet inspector...</div>
+                </div>
+
+                <div class="tier-strip">
+                  <div id="hero-tier-0" class="tier-pill lit"><b>Tier 0</b><br />Guards &amp; SQLi</div>
+                  <div id="hero-tier-1" class="tier-pill lit"><b>Tier 1</b><br />NER Engine</div>
+                  <div id="hero-tier-2" class="tier-pill lit"><b>Tier 2</b><br />nitgate-core/guard</div>
+                  <div id="hero-tier-3" class="tier-pill lit"><b>Vault</b><br />AES-256 Re-Hydrate</div>
+                </div>
+
+                <div class="flow-box active-scan">
+                  <div class="scan-beam"></div>
+                  <div class="flow-label"><span>Protected Egress / Downstream LLM</span><span>ZERO EGRESS</span></div>
+                  <div id="hero-out-text" class="code-line">Waiting for policy decision...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Section -->
+      <section id="product">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Unified 6-Layer Security Platform</span>
+            <h2>Replace Four Fragile Security Tools with <span class="gradient-text">One Autonomous Mesh</span></h2>
+            <p>Powered by proprietary fine-tuned <b>nitgate-core:v1</b> and <b>nitgate-guard:v2</b> 3.8B Security SLMs alongside sub-millisecond deterministic engines.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">01</div>
+              <h3 class="card-title">India DPDP &amp; Global PII Vault</h3>
+              <p class="card-desc">Detects Verhoeff Aadhaar, entity-validated PAN, mod-36 GSTIN, UPI VPAs, IFSC codes, +91 numbers, Devanagari/Hindi PII, API keys, and HIPAA clinical PHI — swapping values with reversible AES-256-GCM tokens.</p>
+            </article>
+
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">02</div>
+              <h3 class="card-title">8-Surface Prompt &amp; Agent Guard</h3>
+              <p class="card-desc">Stops direct overrides, Base64/zero-width evasion, indirect HTML/RAG poisoning, base-model fingerprinting, inter-agent worms, SSRF metadata calls (<code>169.254.169.254</code>), shell injection, and path traversal.</p>
+            </article>
+
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">03</div>
+              <h3 class="card-title">SQLi &amp; Text-to-SQL Safety Gate</h3>
+              <p class="card-desc">Validates untrusted web/chat inputs against UNION/tautology/time-based SQLi and inspects AI-generated SQL to block DDL/DML writes, <code>pg_shadow</code> probes, and un-limited full-table dumps.</p>
+            </article>
+
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">04</div>
+              <h3 class="card-title">MCP Pinning, Memory &amp; HITL</h3>
+              <p class="card-desc">Scans MCP tool schemas for hidden credential exfiltration, pins SHA-256 manifests against rug-pull tampering, blocks memory poisoning, and pauses high-value actions behind Human-in-the-Loop approval tickets.</p>
+            </article>
+
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">05</div>
+              <h3 class="card-title">Drop-In OpenAI Proxy &amp; SSE Guard</h3>
+              <p class="card-desc">Swap just 1 line (<code>base_url="https://api.nitgate.in/v1"</code>). Masks outbound chat prompts, scans streamed SSE response deltas mid-flight for leaked secrets/XSS/spy-pixels, and restores authorized PII cleanly.</p>
+            </article>
+
+            <article class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb">06</div>
+              <h3 class="card-title">PK &rarr; FK Synthetic Staging DB Cloner</h3>
+              <p class="card-desc">Parses SQLite or SQL DDL schemas topologically to synthesize realistic, referentially intact multi-table test databases — enforcing automated Distance-to-Closest-Record &amp; zero-overlap privacy checks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Product Demo Section -->
+      <section id="demo">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Interactive Live Sandbox</span>
+            <h2>See <span class="gradient-text">NitGate</span> Neutralize Real Attacks in Real Time</h2>
+            <p>Cycle through live product scenarios below or trigger real API calls directly against your connected NitGate gateway.</p>
+          </div>
+
+          <div class="glass demo-shell reveal">
+            <div class="tab-strip" role="tablist">
+              <button class="tab-btn active" type="button" data-demo-key="dpdp_pii">India DPDP PII</button>
+              <button class="tab-btn" type="button" data-demo-key="rag_quarantine">RAG Quarantine</button>
+              <button class="tab-btn" type="button" data-demo-key="sql_guard">Text-to-SQL Guard</button>
+              <button class="tab-btn" type="button" data-demo-key="agent_mcp">MCP Schema &amp; Rug-Pull</button>
+              <button class="tab-btn" type="button" data-demo-key="openai_proxy">OpenAI Drop-In Proxy</button>
+              <button class="tab-btn" type="button" data-demo-key="synth_clone">Synthetic FK DB Clone</button>
+            </div>
+
+            <div class="terminal-header">
+              <span id="demo-title" style="font-size:13.5px;font-weight:700;color:#e2e8f0;font-family:var(--font-mono);">POST /v1/firewall/scan</span>
+              <span id="demo-verdict" class="verdict-pill tokenize">TOKENIZE</span>
+            </div>
+
+            <div class="demo-panes">
+              <div class="pane-box">
+                <div class="pane-head"><span>Request Payload (JSON)</span><span>INBOUND</span></div>
+                <pre id="demo-req-json" class="code-block"></pre>
+              </div>
+              <div class="pane-box">
+                <div class="pane-head"><span>NitGate Decision &amp; Sanitized Output</span><span>ENFORCED</span></div>
+                <pre id="demo-res-json" class="code-block"></pre>
+              </div>
+            </div>
+
+            <div class="demo-controls">
+              <span id="demo-live-status" style="font-size:13px;color:var(--text-muted);">Auto-cycling scenarios — pause or test live anytime.</span>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button id="demo-autoplay-btn" type="button" class="btn btn-glass btn-sm">Auto-Cycle: On</button>
+                <button id="demo-run-live-btn" type="button" class="btn btn-primary btn-sm">Run Live API Request</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us, Vision & Mission -->
+      <section id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">About NitGate &bull; nitgate.in</span>
+            <div style="display:flex;justify-content:center;margin:16px 0 18px;">
+              <img src="./assets/nitgate-logo.svg" alt="NitGate — Zero-Egress AI Security Lockup" class="brand-lockup-banner" />
+            </div>
+            <h2>Built in India for <span class="gradient-text">Sovereign Enterprise AI</span></h2>
+            <p>AI adoption stalls when compliance teams rightly refuse to ship raw Aadhaar, PAN, health records, and proprietary code to external security filters. NitGate was engineered to eliminate that trade-off forever.</p>
+          </div>
+
+          <div class="grid-3">
+            <div class="glass glass-interactive card-pad reveal">
+              <div class="icon-orb" style="color:var(--cyan);">US</div>
+              <h3 class="card-title">About Us</h3>
+              <p class="card-desc">NitGate is an AI security &amp; data-privacy engineering company operating out of <b>Pune &amp; Jaipur</b>. We build ultra-compact proprietary Security SLMs (<code>nitgate-core:v1</code> &amp; <code>nitgate-guard:v2</code>), zero-trust runtime gateways, and compliance automation designed specifically for Indian DPDP 2023, RBI/SEBI BFSI, HealthTech, and global SaaS enterprises.</p>
+              <ul class="principle-list">
+                <li><span class="principle-check">&#10003;</span>Zero raw PII logged or cached outside customer VPCs</li>
+                <li><span class="principle-check">&#10003;</span>Works seamlessly across CPU servers &amp; L4/T4 GPU nodes</li>
+              </ul>
+            </div>
+
+            <div class="glass glass-interactive card-pad vision-card reveal">
+              <div class="icon-orb" style="color:var(--indigo);">V</div>
+              <h3 class="card-title">Our Vision</h3>
+              <p class="card-desc">A world where every enterprise can deploy autonomous AI agents, copilots, and internal intelligence without ever exposing customer trust, sovereign data residency, or production databases to leakage or adversarial hijacks.</p>
+              <ul class="principle-list">
+                <li><span class="principle-check">&#10003;</span>Make zero-egress AI security as simple to drop in as an HTTPS reverse proxy</li>
+                <li><span class="principle-check">&#10003;</span>Turn regulatory compliance (DPDP, HIPAA, GDPR, SOC2) into automated cryptographic proof</li>
+              </ul>
+            </div>
+
+            <div class="glass glass-interactive card-pad vision-card mission-card reveal">
+              <div class="icon-orb" style="color:var(--emerald);background:rgba(34,197,94,0.14);border-color:rgba(34,197,94,0.3);">M</div>
+              <h3 class="card-title">Our Mission</h3>
+              <p class="card-desc">Empower banking, fintech, healthcare, and SaaS engineering teams with fast, deterministic + compact SLM guardrails that stop threats in milliseconds, synthesize risk-free test data in seconds, and deploy cleanly in cloud SaaS or air-gapped VPCs in under 15 minutes.</p>
+              <ul class="principle-list">
+                <li><span class="principle-check">&#10003;</span>100% proprietary NitGate stack — zero dependency on frontier third-party moderation APIs</li>
+                <li><span class="principle-check">&#10003;</span>Unify PII Firewall, Agent Guard &amp; DB Cloning in one binary/Helm chart</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inline API Documentation Quickstart -->
+      <section id="api-preview">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Developer-First Integration</span>
+            <h2>Integrate in <span class="gradient-text">Under 5 Minutes</span></h2>
+            <p>Use REST JSON, our official Python (<code>nitgate</code>) &amp; TypeScript (<code>@nitgate/sdk</code>) packages, or NGINX/Envoy edge sidecars.</p>
+          </div>
+
+          <div class="glass card-pad reveal">
+            <div class="code-switcher">
+              <div class="code-switch-bar">
+                <div class="lang-tabs">
+                  <button class="lang-btn active" type="button" data-lang="curl">cURL</button>
+                  <button class="lang-btn" type="button" data-lang="python">Python SDK</button>
+                  <button class="lang-btn" type="button" data-lang="ts">TypeScript SDK</button>
+                  <button class="lang-btn" type="button" data-lang="openai">OpenAI Drop-In</button>
+                </div>
+                <button class="copy-btn" type="button">Copy Snippet</button>
+              </div>
+              <div class="code-switch-body">
+                <div data-lang-pane="curl" style="display:block;">
+<pre class="code-block">curl -s https://api.nitgate.in/v1/firewall/scan \
+  -H "Authorization: Bearer nitg_live_your_key" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "text": "Process refund for Rajesh Verma, PAN ABCPK1234F, UPI rajesh@okicici",
+    "mode": "fast",
+    "policy_profile": "reversible_agent_proxy",
+    "session_id": "checkout-402"
+  }'</pre>
+                </div>
+                <div data-lang-pane="python" style="display:none;">
+<pre class="code-block">from nitgate import NitGateClient, guard_tool
+
+fw = NitGateClient(base_url="https://api.nitgate.in", api_key="nitg_live_your_key")
+res = fw.scan("Verify PAN ABCPK1234F for Rajesh Verma", mode="fast")
+
+@guard_tool(fw, tool_tier="HIGH_RISK", max_amount_inr=50000)
+def payout_customer(upi: str, amount_inr: float):
+    return {"paid": True}</pre>
+                </div>
+                <div data-lang-pane="ts" style="display:none;">
+<pre class="code-block">import { NitGateClient } from "@nitgate/sdk";
+
+const fw = new NitGateClient({
+  baseUrl: "https://api.nitgate.in",
+  apiKey: "nitg_live_your_key",
+});
+const result = await fw.scan("Email ops@acme.in PAN ABCPK1234F", "web-sess-1", "fast");</pre>
+                </div>
+                <div data-lang-pane="openai" style="display:none;">
+<pre class="code-block">from openai import OpenAI
+
+# Swap base_url ONLY — NitGate masks PII outbound &amp; guards streamed chunks inbound
+client = OpenAI(base_url="https://api.nitgate.in/v1", api_key="nitg_live_your_key")
+reply = client.chat.completions.create(
+    model="nitgate-core:v1",
+    messages=[{"role": "user", "content": "Check KYC status for PAN ABCPK1234F"}],
+)</pre>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+              <span style="font-size:14px;color:var(--text-secondary);">Full request schemas, authentication headers, error codes, and all 20+ endpoint specs included.</span>
+              <a href="./docs.html" class="btn btn-primary">Open Complete API Documentation &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Transparent SaaS &amp; Enterprise VPC Pricing</span>
+            <h2>Start Free on Cloud SaaS. <span class="gradient-text">Scale Into Your Own VPC.</span></h2>
+            <p>Pay per protected API call via Razorpay (INR) or Stripe (USD), or license annual self-hosted Helm/Terraform appliances with zero data egress.</p>
+          </div>
+
+          <div class="grid-3">
+            <div class="glass glass-interactive card-pad reveal">
+              <div class="pill-badge" style="margin-bottom:14px;">Starter SaaS</div>
+              <h3 class="card-title" style="font-size:28px;">&#8377;2,500 <span style="font-size:14px;color:var(--text-muted);font-weight:500;">/ $30 pack</span></h3>
+              <p class="card-desc">Instant 50,000 Security Credits (<code>&#8377;0.05/credit</code>) + 1,000 free trial credits on hosted SaaS. Ideal for startups &amp; staging tests.</p>
+              <ul class="principle-list" style="margin-bottom:22px;">
+                <li><span class="principle-check">&#10003;</span>120 RPM quota &amp; SHA-256 API keys</li>
+                <li><span class="principle-check">&#10003;</span>DPDP PII, Prompt &amp; SQL Guards</li>
+                <li><span class="principle-check">&#10003;</span>Razorpay / Stripe &amp; live token reports</li>
+              </ul>
+              <a href="#request-demo" data-select-plan="Starter Cloud SaaS (50k credits @ ₹2,500)" class="btn btn-glass" style="width:100%;">Request Starter Access</a>
+            </div>
+
+            <div class="glass glass-interactive card-pad reveal" style="border-color:rgba(56,189,248,0.45);">
+              <div class="pill-badge" style="margin-bottom:14px;background:rgba(99,102,241,0.22);border-color:rgba(99,102,241,0.5);">Client VPC Hybrid (BYOC)</div>
+              <h3 class="card-title" style="font-size:28px;">&#8377;15,000 <span style="font-size:14px;color:var(--text-muted);font-weight:500;">/ mo floor + &#8377;0.03/cr</span></h3>
+              <p class="card-desc">Run inside your own VPS with <b>5,00,000 monthly credits included</b> (after one-time Setup + 45-day Starter pack) and 40% BYOC overage discount.</p>
+              <ul class="principle-list" style="margin-bottom:22px;">
+                <li><span class="principle-check">&#10003;</span>Zero outbound PII + full Agentic MCP/HITL</li>
+                <li><span class="principle-check">&#10003;</span>Signed Ed25519 keys &amp; remote receipt telemetry</li>
+                <li><span class="principle-check">&#10003;</span>PK-&gt;FK synthetic DB cloning + SSE guard</li>
+              </ul>
+              <a href="#request-demo" data-select-plan="Client VPC Hybrid BYOC (Setup + ₹15k/mo Floor + ₹0.03/credit)" class="btn btn-primary" style="width:100%;">Launch on Your VPC</a>
+            </div>
+
+            <div class="glass glass-interactive card-pad reveal">
+              <div class="pill-badge" style="margin-bottom:14px;background:rgba(34,197,94,0.16);border-color:rgba(34,197,94,0.4);color:#bbf7d0;">Sovereign Enterprise VPC</div>
+              <h3 class="card-title" style="font-size:28px;">Custom Annual <span style="font-size:14px;color:var(--text-muted);font-weight:500;">(AWS / GCP / Air-Gapped)</span></h3>
+              <p class="card-desc">Hardened bytecode appliance, Helm chart, Terraform Mumbai VPC, Dual-LoRA GPU worker &amp; air-gapped Ed25519 annual clusters.</p>
+              <ul class="principle-list" style="margin-bottom:22px;">
+                <li><span class="principle-check">&#10003;</span>100% air-gapped Ed25519 (<code>NITG1.*</code>) license</li>
+                <li><span class="principle-check">&#10003;</span>HMAC signed zero-PII usage receipts</li>
+                <li><span class="principle-check">&#10003;</span>Dedicated onboarding &amp; custom domain SLA</li>
+              </ul>
+              <a href="#request-demo" data-select-plan="Sovereign Enterprise Annual VPC" class="btn btn-glass" style="width:100%;">Request Enterprise Architecture</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical & Compliance FAQ (SEO Indexable) -->
+      <section id="faq">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Enterprise FAQ &bull; Technical Clarity</span>
+            <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+            <p>Everything CISOs, CTOs, DPOs, and AI platform engineers ask before deploying NitGate inside production VPCs.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="glass faq-item reveal" open>
+              <summary>How does NitGate help comply with India DPDP Act 2023 and RBI guidelines?</summary>
+              <p>NitGate inspects traffic locally inside your VPC to mask Verhoeff-validated Aadhaar, PAN, GSTIN, UPI VPAs, phone numbers, Hinglish/Devanagari identifiers, and secrets using reversible AES-256-GCM vault tokens — storing zero plaintext PII in audit tables while exporting DPO-ready compliance ledgers.</p>
+            </details>
+
+            <details class="glass faq-item reveal">
+              <summary>Can NitGate run completely inside our own VPS or air-gapped VPC?</summary>
+              <p>Yes. NitGate packages its compiled bytecode gateway alongside local <code>nitgate-core:v1</code> and <code>nitgate-guard:v2</code> SLMs into Docker/Helm/Terraform stacks. Air-gapped deployments run with zero outbound internet using offline signed Ed25519 licenses.</p>
+            </details>
+
+            <details class="glass faq-item reveal">
+              <summary>How are Client-VPS deployments priced when we bring our own compute?</summary>
+              <p>Because you provide your own VPS/GPU infrastructure, NitGate removes cloud GPU markups: onboarding includes a one-time setup with 5,00,000 starter credits valid for 45 days, followed by a ₹15,000/month platform floor (5,00,000 credits included) and ₹0.03 per overage credit with high-volume enterprise slabs.</p>
+            </details>
+
+            <details class="glass faq-item reveal">
+              <summary>What LLM, Agentic AI, and Database threats does NitGate block?</summary>
+              <p>NitGate stops direct and indirect prompt injections, Base64/zero-width evasion, poisoned RAG chunks (via surgical document quarantine), MCP tool rug-pulls via SHA-256 pinning, agent memory poisoning, SSRF/shell tool arguments, malicious Text-to-SQL statements, and Denial-of-Wallet retry loops.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Request Demo & Contact Forms -->
+      <section id="request-demo">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="pill-badge">Start Your Pilot &bull; Fast Onboarding</span>
+            <h2>Request a <span class="gradient-text">Live Demo</span> or Talk to Engineering</h2>
+            <p>Schedule a 15-minute DPDP exposure audit &amp; firewall walkthrough, or send questions directly to our team at <b>nitgate.in</b>.</p>
+          </div>
+
+          <div class="grid-2" id="contact">
+            <!-- Request Demo Form -->
+            <div class="glass card-pad reveal">
+              <h3 class="card-title" style="font-size:22px;margin-bottom:6px;">Request Product Demo</h3>
+              <p class="card-desc" style="margin-bottom:18px;">Get a guided walkthrough on your API payloads, RAG documents, or staging schema.</p>
+
+              <form id="demo-form">
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="d-name">Full Name *</label>
+                    <input id="d-name" name="full_name" class="glass-input" required placeholder="Ananya Sharma" />
+                  </div>
+                  <div class="field-group">
+                    <label for="d-email">Work Email *</label>
+                    <input id="d-email" name="work_email" type="email" class="glass-input" required placeholder="ananya@fintechco.in" />
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="d-company">Company / Organization</label>
+                    <input id="d-company" name="company" class="glass-input" placeholder="FinTrust Lending Pvt Ltd" />
+                  </div>
+                  <div class="field-group">
+                    <label for="d-phone">Phone / WhatsApp</label>
+                    <input id="d-phone" name="phone" class="glass-input" placeholder="+91 98290 00000" />
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="d-deploy">Preferred Deployment</label>
+                    <select id="d-deploy" name="deployment_pref" class="glass-select">
+                      <option>Self-Hosted AWS/GCP Private VPC</option>
+                      <option>NitGate Managed SaaS (api.nitgate.in)</option>
+                      <option>Air-Gapped On-Premises Docker/Helm</option>
+                      <option>NGINX / Envoy Sidecar Mesh</option>
+                    </select>
+                  </div>
+                  <div class="field-group">
+                    <label for="d-case">Primary Use Case</label>
+                    <select id="d-case" name="use_case" class="glass-select">
+                      <option>DPDP PII Firewall + Agentic Guard</option>
+                      <option>OpenAI Proxy + Egress Leak Protection</option>
+                      <option>Text-to-SQL &amp; RAG Quarantine</option>
+                      <option>PK->FK Synthetic Staging DB Cloner</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="d-notes">Environment Notes / Volume Estimate</label>
+                  <textarea id="d-notes" name="notes" class="glass-textarea" placeholder="e.g., ~2M monthly LLM prompts, Postgres CRM staging cloning needed for 15 QA engineers..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width:100%;">Schedule My Live Demo</button>
+                <div id="demo-feedback" class="form-feedback"></div>
+              </form>
+            </div>
+
+            <!-- Contact Us Form -->
+            <div class="glass card-pad reveal">
+              <h3 class="card-title" style="font-size:22px;margin-bottom:6px;">Contact Us</h3>
+              <p class="card-desc" style="margin-bottom:18px;">Have security architecture, DPDP compliance, pricing, or partnership questions? Reach out anytime.</p>
+
+              <form id="contact-form">
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="c-name">Your Name *</label>
+                    <input id="c-name" name="full_name" class="glass-input" required placeholder="Rohan Kulkarni" />
+                  </div>
+                  <div class="field-group">
+                    <label for="c-email">Email Address *</label>
+                    <input id="c-email" name="work_email" type="email" class="glass-input" required placeholder="rohan@company.in" />
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label for="c-company">Organization</label>
+                    <input id="c-company" name="company" class="glass-input" placeholder="HealthStack Labs" />
+                  </div>
+                  <div class="field-group">
+                    <label for="c-topic">Topic</label>
+                    <select id="c-topic" name="topic" class="glass-select">
+                      <option>Enterprise Sales &amp; VPC Licensing</option>
+                      <option>Technical Integration &amp; APIs</option>
+                      <option>Security &amp; DPDP Architecture Review</option>
+                      <option>Agency / System Integrator Partnership</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="c-msg">Message *</label>
+                  <textarea id="c-msg" name="message" class="glass-textarea" required placeholder="Tell us how your engineering team is using LLMs, AI agents, or staging databases..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-glass" style="width:100%;">Send Message to NitGate</button>
+                <div id="contact-feedback" class="form-feedback"></div>
+              </form>
+
+              <div style="margin-top:20px;padding-top:16px;border-top:1px solid rgba(148,163,184,0.14);display:grid;gap:6px;font-size:13px;color:var(--text-secondary);">
+                <div><b>Website:</b> <a href="https://nitgate.in" style="color:var(--cyan);">https://nitgate.in</a> &bull; <b>Docs:</b> <a href="./docs.html" style="color:var(--cyan);">API Reference</a></div>
+                <div><b>Direct Onboarding Email:</b> <a href="mailto:itishreegoyal2115@gmail.com" style="color:var(--cyan);">itishreegoyal2115@gmail.com</a></div>
+                <div><b>Sales &amp; Support:</b> <a href="mailto:sales@nitgate.in" style="color:var(--cyan);">sales@nitgate.in</a> &bull; <b>Base:</b> Pune &amp; Jaipur, India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="./" class="brand-mark" style="margin-bottom:14px;" aria-label="NitGate — Zero-Egress AI Security">
+              <img src="./assets/nitgate-logo.svg" alt="NitGate Logo" class="brand-lockup-banner" style="height:54px;" />
+            </a>
+            <p class="card-desc" style="max-width:340px;">Zero-Egress PII Firewall, Agentic Security Control Plane &amp; Synthetic Staging Twin Platform engineered for DPDP, BFSI, HealthTech, and SaaS.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#product">Security Layers</a></li>
+              <li><a href="#demo">Live Interactive Demo</a></li>
+              <li><a href="#pricing">SaaS &amp; VPC Pricing</a></li>
+              <li><a href="#faq">Security FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Developers</h4>
+            <ul>
+              <li><a href="./docs.html">API Reference</a></li>
+              <li><a href="./docs.html#auth">Bearer Keys &amp; Metering</a></li>
+              <li><a href="./docs.html#sdk">Python &amp; TS SDKs</a></li>
+              <li><a href="./docs.html#ep-orch">Autonomous Orchestrator</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#about">Vision &amp; Mission</a></li>
+              <li><a href="#request-demo">Request Demo</a></li>
+              <li><a href="mailto:itishreegoyal2115@gmail.com">itishreegoyal2115@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:28px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.12);font-size:12.5px;color:var(--text-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+          <span>&copy; 2026 NitGate Security (nitgate.in). All rights reserved.</span>
+          <span>Zero-Egress • Dual-SLM Security • Ed25519 Air-Gapped Licensing</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "NitGate — Zero-Egress AI Security & DPDP PII Firewall",
+  "short_name": "NitGate",
+  "description": "Sovereign AI privacy firewall, prompt/SQL injection guard, agentic MCP firewall, and PK->FK synthetic DB cloner.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050814",
+  "theme_color": "#050814",
+  "icons": [
+    {
+      "src": "./assets/nitgate-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/nitgate-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/nitgate-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

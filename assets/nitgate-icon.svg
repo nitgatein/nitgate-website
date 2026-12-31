@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="NitGate Security Shield Emblem">
+  <defs>
+    <!-- Outer Glow & Rim Gradients -->
+    <linearGradient id="ng-rim" x1="64" y1="40" x2="448" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="52%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <linearGradient id="ng-inner-rim" x1="90" y1="64" x2="422" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.35" />
+    </linearGradient>
+
+    <radialGradient id="ng-bg-obsidian" cx="50%" cy="32%" r="70%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#132245" />
+      <stop offset="58%" stop-color="#091024" />
+      <stop offset="100%" stop-color="#040712" />
+    </radialGradient>
+
+    <radialGradient id="ng-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#040712" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Gate Pillars & Diagonal Bridge Gradients -->
+    <linearGradient id="ng-pillar-left" x1="150" y1="136" x2="196" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#dbeafe" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+
+    <linearGradient id="ng-pillar-right" x1="316" y1="136" x2="362" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a5f3fc" />
+      <stop offset="52%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+
+    <linearGradient id="ng-bridge" x1="168" y1="144" x2="344" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    <linearGradient id="ng-core-gem" x1="256" y1="216" x2="256" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecfeff" />
+      <stop offset="38%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    <filter id="ng-soft-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle Radial Aura inside Bounds -->
+  <circle cx="256" cy="256" r="244" fill="url(#ng-aura)" />
+
+  <!-- Outer Chamfered Shield Portal -->
+  <path
+    d="M 256 30
+       L 434 94
+       C 444 98 450 107 450 118
+       L 446 254
+       C 444 358 366 436 266 477
+       C 260 480 252 480 246 477
+       C 146 436 68 358 66 254
+       L 62 118
+       C 62 107 68 98 78 94
+       Z"
+    fill="url(#ng-bg-obsidian)"
+    stroke="url(#ng-rim)"
+    stroke-width="11"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Specular Gate Frame -->
+  <path
+    d="M 256 54
+       L 416 112
+       L 422 252
+       C 420 344 351 414 256 453
+       C 161 414 92 344 90 252
+       L 96 112
+       Z"
+    fill="none"
+    stroke="url(#ng-inner-rim)"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Top & Bottom Gate Keystone Indicators -->
+  <path d="M 232 68 L 256 54 L 280 68 L 256 80 Z" fill="#38bdf8" opacity="0.88" />
+  <path d="M 244 432 L 256 450 L 268 432 L 256 420 Z" fill="#22c55e" opacity="0.85" />
+
+  <!-- Subtle Horizontal Gate Threshold Scan Line -->
+  <line x1="112" y1="256" x2="400" y2="256" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 8" />
+
+  <!-- Sculpted Monogram 'N' Gate Architecture -->
+  <!-- Left Intake Gate Pillar (Chamfered Top & Bottom) -->
+  <path
+    d="M 148 158
+       L 192 138
+       L 192 372
+       L 148 352
+       Z"
+    fill="url(#ng-pillar-left)"
+  />
+
+  <!-- Right Egress Gate Pillar (Chamfered Top & Bottom) -->
+  <path
+    d="M 320 140
+       L 364 160
+       L 364 352
+       L 320 374
+       Z"
+    fill="url(#ng-pillar-right)"
+  />
+
+  <!-- Diagonal Cybernetic Inspection Bridge connecting the Pillars -->
+  <path
+    d="M 176 142
+       L 206 142
+       L 336 318
+       L 336 370
+       L 306 370
+       L 176 194
+       Z"
+    fill="url(#ng-bridge)"
+    filter="url(#ng-soft-glow)"
+  />
+
+  <!-- Centerpiece Zero-Trust Sentinel Diamond Core -->
+  <path
+    d="M 256 218
+       L 292 256
+       L 256 294
+       L 220 256
+       Z"
+    fill="#060c1d"
+    stroke="#38bdf8"
+    stroke-width="3.5"
+  />
+  <path
+    d="M 256 230
+       L 280 256
+       L 256 282
+       L 232 256
+       Z"
+    fill="url(#ng-core-gem)"
+  />
+  <!-- Micro Bright Core Spark -->
+  <circle cx="256" cy="256" r="4.5" fill="#ffffff" />
+</svg>
